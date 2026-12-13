@@ -1,0 +1,224 @@
+fileFormatVersion: 2
+guid: 240a3bfbba198ec43b8a3fb2e637583a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rod
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 118
+        width: 128
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e13647a5c4bf4ec45a02e5fe6c5b003b
+      internalID: 1845828861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knob
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 87
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aec7de1664b84da4bb021e39b39aa230
+      internalID: 1744540824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      coal: -2130921531
+      coal2: -367729244
+      iron: 161712553
+      knob: 1744540824
+      leverBg: -745631348
+      rock_10: 973819828
+      rock_11: 841464870
+      rock_12: -158553015
+      rock_13: -424381140
+      rock_14: 1704733305
+      rock_15: 548955812
+      rock_16: -1639583051
+      rock_17: 1729130703
+      rock_18: 1561470630
+      rock_19: -395896341
+      rock_20: -871943327
+      rock_21: 1000123027
+      rock_22: 1208536165
+      rock_23: -80783998
+      rock_24: -2009345892
+      rock_25: -519143141
+      rock_26: 1091020838
+      rock_27: 1579579222
+      rock_28: 1586165146
+      rock_29: -226776490
+      rock_30: 2004891649
+      rock_31: -246863851
+      rock_32: -237247117
+      rock_33: 836928353
+      rock_34: 981239339
+      rock_35: 1524094310
+      rock_36: -1208745744
+      rock_37: -500516194
+      rock_38: 921238506
+      rock_39: -1225726818
+      rock_4: -705181494
+      rock_40: -1359491532
+      rock_41: -1601797807
+      rock_42: 1790026919
+      rock_43: 848622829
+      rock_44: -975145902
+      rock_45: -1611276571
+      rock_46: 241966498
+      rock_47: 1818070224
+      rock_48: -2087619382
+      rock_49: -1665012294
+      rock_5: 366515498
+      rock_50: -239524915
+      rock_51: 229508997
+      rock_52: -1399221546
+      rock_53: 1832338816
+      rock_54: 1724987640
+      rock_55: -1653620307
+      rock_56: 2106923255
+      rock_57: 1560296631
+      rock_58: 1943895795
+      rock_59: -939312096
+      rock_6: -903781016
+      rock_60: -2042847852
+      rock_61: 2136550900
+      rock_62: -983253368
+      rock_63: -1297884883
+      rock_7: -1729846062
+      rock_8: -813153986
+      rock_9: 415469911
+      rod: 1845828861
+      stone: 1461509626
+      tab: 1773092689
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
